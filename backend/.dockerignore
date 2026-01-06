@@ -1,0 +1,37 @@
+# 依赖目录
+node_modules/
+vendor/
+
+# 构建产物
+dist/
+build/
+
+# 开发文件
+*.log
+*.tmp
+.DS_Store
+
+# IDE配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 测试文件
+coverage/
+*.test
+*.out
+
+# 环境配置
+.env
+.env.local
+.env.*.local
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
